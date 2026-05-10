@@ -1,0 +1,196 @@
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestSafeCall.test_returns_fallback_on_exception.<locals>.bad failed: boom
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestSafeCall.test_fallback_none_by_default.<locals>.bad failed: oops
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 1/3 failed: not yet
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 2/3 failed: not yet
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 1/3 failed: always
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 2/3 failed: always
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 3/3 failed: always
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 1/2 failed: fail
+2026-04-24 11:57:50  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 2/2 failed: fail
+2026-04-24 11:57:50  WARNING   fitness_trainer — Invalid joint angle value: 'bad'
+2026-04-24 11:57:50  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:50  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:50  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 11:57:51  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:57:51  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:57:51  ERROR     fitness_trainer — Unexpected crash: unexpected crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 357, in test_unexpected_exception_handled
+    raise RuntimeError("unexpected crash")
+RuntimeError: unexpected crash
+
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  ERROR     fitness_trainer — Unexpected crash: simulated crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 365, in test_db_end_session_called_on_exit
+    raise RuntimeError("simulated crash")
+RuntimeError: simulated crash
+
+2026-04-24 11:57:51  INFO      fitness_trainer — Session saved to database
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:57:51  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:57:51  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 11:57:51  INFO      fitness_trainer — Session saved to database
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:57:51  ERROR     fitness_trainer — Unexpected crash: oops
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 384, in test_works_without_optional_args
+    raise ValueError("oops")
+ValueError: oops
+
+2026-04-24 11:57:51  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestSafeCall.test_returns_fallback_on_exception.<locals>.bad failed: boom
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestSafeCall.test_fallback_none_by_default.<locals>.bad failed: oops
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 1/3 failed: not yet
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 2/3 failed: not yet
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 1/3 failed: always
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 2/3 failed: always
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 3/3 failed: always
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 1/2 failed: fail
+2026-04-24 11:59:10  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 2/2 failed: fail
+2026-04-24 11:59:10  WARNING   fitness_trainer — Invalid joint angle value: 'bad'
+2026-04-24 11:59:10  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:10  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:10  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:10  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 11:59:11  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:11  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:11  ERROR     fitness_trainer — Unexpected crash: unexpected crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 357, in test_unexpected_exception_handled
+    raise RuntimeError("unexpected crash")
+RuntimeError: unexpected crash
+
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  ERROR     fitness_trainer — Unexpected crash: simulated crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 365, in test_db_end_session_called_on_exit
+    raise RuntimeError("simulated crash")
+RuntimeError: simulated crash
+
+2026-04-24 11:59:11  INFO      fitness_trainer — Session saved to database
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:11  INFO      fitness_trainer — Database opened successfully
+2026-04-24 11:59:11  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 11:59:11  INFO      fitness_trainer — Session saved to database
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:11  ERROR     fitness_trainer — Unexpected crash: oops
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 384, in test_works_without_optional_args
+    raise ValueError("oops")
+ValueError: oops
+
+2026-04-24 11:59:11  INFO      fitness_trainer — Shutdown complete
+2026-04-24 11:59:33  INFO      fitness_trainer — Starting workout session
+2026-04-24 12:00:24  INFO      fitness_trainer — Camera 0 opened on attempt 1
+2026-04-24 12:04:30  INFO      fitness_trainer — Starting workout session
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestSafeCall.test_returns_fallback_on_exception.<locals>.bad failed: boom
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestSafeCall.test_fallback_none_by_default.<locals>.bad failed: oops
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 1/3 failed: not yet
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_retries_on_failure_then_succeeds.<locals>.func attempt 2/3 failed: not yet
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 1/3 failed: always
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 2/3 failed: always
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_raises_after_all_attempts.<locals>.always_fails attempt 3/3 failed: always
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 1/2 failed: fail
+2026-04-24 12:04:56  WARNING   fitness_trainer — TestRetry.test_calls_on_fail_callback.<locals>.always_fails attempt 2/2 failed: fail
+2026-04-24 12:04:56  WARNING   fitness_trainer — Invalid joint angle value: 'bad'
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:56  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 12:04:56  WARNING   fitness_trainer — Pose engine error: MediaPipe exploded
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:04:57  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:04:57  ERROR     fitness_trainer — Unexpected crash: unexpected crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 357, in test_unexpected_exception_handled
+    raise RuntimeError("unexpected crash")
+RuntimeError: unexpected crash
+
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:04:57  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:57  ERROR     fitness_trainer — Unexpected crash: simulated crash
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 365, in test_db_end_session_called_on_exit
+    raise RuntimeError("simulated crash")
+RuntimeError: simulated crash
+
+2026-04-24 12:04:57  INFO      fitness_trainer — Session saved to database
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:04:57  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:04:57  INFO      fitness_trainer — Workout stopped by user (Ctrl+C)
+2026-04-24 12:04:57  INFO      fitness_trainer — Session saved to database
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:04:57  ERROR     fitness_trainer — Unexpected crash: oops
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\tests\test_error_handling.py", line 384, in test_works_without_optional_args
+    raise ValueError("oops")
+ValueError: oops
+
+2026-04-24 12:04:57  INFO      fitness_trainer — Shutdown complete
+2026-04-24 12:05:26  INFO      fitness_trainer — Camera 0 opened on attempt 1
+2026-04-24 12:05:27  INFO      fitness_trainer — Database opened successfully
+2026-04-24 12:05:47  INFO      fitness_trainer — Switched to exercise: push_up
+2026-04-24 12:05:53  ERROR     fitness_trainer — Unexpected crash: SafeDB.log_fatigue_event() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\error_handling.py", line 418, in graceful_shutdown
+    yield
+  File "C:\Users\Harshitha\Downloads\ai_fitness_trainer\demo_module4.py", line 328, in run
+    db.log_fatigue_event(
+    ~~~~~~~~~~~~~~~~~~~~^
+        set_id, rep_num,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        signals=fat_report.signals_fired,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: SafeDB.log_fatigue_event() takes 2 positional arguments but 3 were given
+
+2026-04-24 12:05:53  INFO      fitness_trainer — Session saved to database
+2026-04-24 12:05:53  INFO      fitness_trainer — Camera 0 released. Drop rate: 0.0%
+2026-04-24 12:05:53  INFO      fitness_trainer — Shutdown complete

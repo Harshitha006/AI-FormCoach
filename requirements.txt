@@ -1,0 +1,19 @@
+# AI Fitness Trainer — Python dependencies
+# Install everything:
+#   pip install -r requirements.txt
+
+# ── Core vision ──────────────────────────────────────────────────────────────
+opencv-python>=4.9.0
+mediapipe>=0.10.0
+numpy>=1.26.0
+
+# ── ML classifier ────────────────────────────────────────────────────────────
+scikit-learn>=1.4.0
+pandas>=2.2.0
+
+# ── Dashboard ────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=8.0.0
